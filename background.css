@@ -1,0 +1,45 @@
+#container {
+  background-color: aquamarine;
+  background-image: url(giphy.gif.gif);
+  height: 2600px;
+  background-repeat: repeat;
+  background-position: center center;
+  background-attachment: scroll;
+}
+
+.desc {
+  border: 10px dotted grey;
+  margin: 10px;
+  padding: 10px;
+  width: 400px;
+  height: 200px;
+}
+
+#clip-border {
+  /* background-color: blueviolet;
+  background-clip: border-box;
+  background-image: url(back.avi); */
+  background: repeating-linear-gradient(
+    yellow,
+    yellow 20px,
+    red 20px,
+    red 40px
+  );
+}
+
+#clip-padding {
+  /* background-color: brown;
+  background-clip: padding-box; */
+  background: radial-gradient(circle at 20% 20%, white, yellow, blue, red);
+}
+#clip-content {
+  /* background: linear-gradient(to right bottom, blue, white); */
+  background: linear-gradient(to bottom, red, white 30%, blue);
+}
+ul {
+  list-style-type: none;
+  margin-left: -30px;
+  background-image: url(bookicon.webp);
+  background-repeat: no-repeat;
+  background-position: left center;
+}

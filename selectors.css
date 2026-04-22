@@ -1,0 +1,56 @@
+/* 하위 선택자 */
+section p {
+  color: blue;
+}
+/* 자작 선택자 */
+section > p {
+  color: blue;
+}
+/* 인접 형제 선택자 */
+h1 + p {
+  background-color: yellow;
+}
+/* 형제 선택자 */
+h1 ~ p {
+  font-size: 30px;
+}
+a[href] {
+  background: yellow;
+  border: 1px solid grey;
+}
+
+a[href='https://www.naver.com'] {
+  background: blueviolet;
+  border: 1px solid grey;
+}
+a[target='_blank'] {
+  font-size: 30px;
+}
+
+[class~='button'] {
+  border-radius: 5px;
+  font-size: 35px;
+  background-color: aqua;
+}
+
+a[href*='w3'] {
+  background-color: blue;
+  color: white;
+}
+
+a[href*='www'] {
+  font-weight: bolder;
+}
+
+a[href*='joongbu']:active {
+  color: blue;
+  background-color: aqua;
+}
+li.new::after {
+  content: 'New!!!';
+  font-size: x-small;
+  padding: 2px 4px;
+  margin: 0 10px;
+  background-color: red;
+  color: white;
+}
